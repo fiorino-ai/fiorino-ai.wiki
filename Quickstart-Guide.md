@@ -80,7 +80,7 @@ curl -X POST "http://localhost:8000/api/v1/usage/track" \
 
 ```bash
 curl -X POST "http://localhost:8000/api/v1/usage/track" \
-  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "X-API-Key: YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "provider_name": "openai",
