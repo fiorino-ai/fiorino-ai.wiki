@@ -26,12 +26,18 @@ You'll be prompted to:
 2. The system will generate a secure password
 3. **Important**: Save the generated password securely - it will only be shown once!
 
-## 3. Setup LLM Pricing
+## 3. Create a Realm
 
 1. Log in to the dashboard at [localhost:8000/app](http://localhost:8000/app)
-2. Navigate to "LLM Models" section
-3. Click "Add New Model"
-4. Fill in the model details:
+2. Create a new realm following the wizard
+
+![Wizard Create Realm](https://github.com/user-attachments/assets/609f2356-43b1-4170-9f63-4d142e06e776)
+
+## 4. Setup LLM Pricing
+
+1. Navigate to "LLM Models" section
+2. Click "Add New Model"
+3. Fill in the model details:
    - Provider Name (e.g., "openai")
    - Model Name (e.g., "gpt-4")
    - Price per unit
@@ -40,12 +46,16 @@ You'll be prompted to:
 
 Remember the `provider_name` and `llm_model_name` you set - you'll need these for the API calls.
 
+![Cost Management](https://github.com/user-attachments/assets/5617b1bc-ed36-4d9e-92be-f62d08a3eea9)
+
 ## 4. Create API Key
 
 1. In the dashboard, go to "API Keys" section
 2. Click "Create New API Key"
 3. Give your key a name
 4. Copy and save the API key securely - it will only be shown once!
+
+![API Integration](https://github.com/user-attachments/assets/2a7456c3-cdd8-4ced-acd8-84d54989f120)
 
 ## 5. Track LLM Usage
 
